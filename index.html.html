@@ -1,0 +1,1696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Emerald Digital Academy Premium CBT - Finance & Accounts Cadre</title>
+<style>
+:root{--emerald:#047857;--emerald-dark:#064e3b;--emerald-soft:#d1fae5;--gold:#f59e0b;--bg:#eefdf5;--card:rgba(255,255,255,.86);--text:#10251e;--muted:#587066;--danger:#dc2626;--blue:#2563eb;--grey:#e5e7eb;--shadow:0 20px 50px rgba(4,120,87,.18)}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:linear-gradient(135deg,#ecfdf5,#f8fafc 45%,#d1fae5);color:var(--text);min-height:100vh}.hero{background:linear-gradient(135deg,var(--emerald-dark),var(--emerald),#10b981);color:#fff;padding:26px 18px 34px;border-bottom-left-radius:34px;border-bottom-right-radius:34px;box-shadow:var(--shadow)}.hero-inner{max-width:1180px;margin:0 auto;display:flex;justify-content:space-between;gap:18px;align-items:center;flex-wrap:wrap}h1{margin:0 0 7px;font-size:clamp(1.45rem,4vw,2.45rem);letter-spacing:-.03em}.subtitle{margin:0;font-size:.98rem;opacity:.95;line-height:1.6}.badge{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.33);padding:10px 14px;border-radius:999px;font-weight:700;backdrop-filter:blur(10px)}.container{max-width:1180px;margin:-22px auto 40px;padding:0 16px}.card{background:var(--card);border:1px solid rgba(255,255,255,.75);border-radius:28px;box-shadow:var(--shadow);backdrop-filter:blur(16px);padding:22px}.setup{max-width:790px;margin:0 auto}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}label{font-size:.86rem;font-weight:800;color:var(--emerald-dark);display:block;margin-bottom:7px}input,select{width:100%;padding:14px 15px;border:1px solid #cbd5e1;border-radius:16px;background:#fff;font-size:1rem;outline:none}input:focus,select:focus{border-color:var(--emerald);box-shadow:0 0 0 4px rgba(16,185,129,.14)}.gl-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}.gl-card{border:1.5px solid #cbd5e1;background:#fff;padding:16px;border-radius:20px;cursor:pointer;transition:.2s;min-height:112px}.gl-card:hover,.gl-card.active{border-color:var(--emerald);transform:translateY(-2px);box-shadow:0 14px 26px rgba(4,120,87,.14)}.gl-card strong{display:block;color:var(--emerald-dark);margin-bottom:7px}.gl-card span{font-size:.84rem;color:var(--muted);line-height:1.45}.btn{border:0;border-radius:16px;padding:13px 18px;font-weight:900;cursor:pointer;transition:.2s;font-size:.98rem}.btn-primary{background:linear-gradient(135deg,var(--emerald-dark),var(--emerald));color:#fff;box-shadow:0 14px 26px rgba(4,120,87,.22)}.btn-secondary{background:#fff;color:var(--emerald-dark);border:1px solid #cbd5e1}.btn-danger{background:var(--danger);color:#fff}.btn:disabled{opacity:.55;cursor:not-allowed}.exam-layout{display:grid;grid-template-columns:minmax(0,1fr) 245px;gap:18px;align-items:start}.topbar{position:sticky;top:0;z-index:20;margin-bottom:16px;display:flex;justify-content:space-between;gap:12px;align-items:center;background:rgba(255,255,255,.88);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.8);border-radius:22px;padding:13px 16px;box-shadow:0 10px 24px rgba(15,23,42,.08)}.timer{font-size:1.15rem;font-weight:950;color:var(--emerald-dark);padding:8px 12px;border-radius:14px;background:var(--emerald-soft)}.timer.danger{background:#fee2e2;color:var(--danger)}.meta{font-size:.88rem;color:var(--muted);font-weight:700}.question-card{min-height:430px}.q-label{color:var(--muted);font-size:.9rem;font-weight:800;margin-bottom:14px}.question-text{font-size:1.12rem;line-height:1.7;font-weight:800;margin-bottom:18px}.option{width:100%;text-align:left;margin:10px 0;padding:14px 14px;border-radius:18px;border:1.5px solid #d1d5db;background:#fff;cursor:pointer;font-size:1rem;line-height:1.5;display:flex;gap:10px;align-items:flex-start}.option:hover{border-color:var(--emerald)}.option.selected{border-color:var(--emerald);background:var(--emerald-soft);box-shadow:0 10px 22px rgba(4,120,87,.12)}.letter{font-weight:950;color:var(--emerald-dark);min-width:24px}.nav-row{display:flex;justify-content:space-between;gap:10px;margin-top:18px;flex-wrap:wrap}.palette{position:sticky;top:90px}.palette h3{margin:0 0 10px;font-size:1rem;color:var(--emerald-dark)}.pal-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.pal-btn{border:0;border-radius:12px;height:38px;font-weight:950;cursor:pointer;color:#111827;background:var(--grey)}.pal-btn.current{background:var(--blue);color:#fff}.pal-btn.answered{background:var(--emerald);color:#fff}.pal-note{font-size:.78rem;color:var(--muted);line-height:1.5;margin-top:12px}.summary-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}.summary-box{background:#fff;border-radius:18px;padding:16px;text-align:center;border:1px solid #e5e7eb}.summary-box strong{font-size:1.6rem;color:var(--emerald-dark)}.review-item{background:#fff;border:1px solid #e5e7eb;border-radius:20px;padding:16px;margin:12px 0}.correct{color:var(--emerald);font-weight:900}.wrong{color:var(--danger);font-weight:900}.hidden{display:none!important}.modal-backdrop{position:fixed;inset:0;background:rgba(15,23,42,.58);display:flex;align-items:center;justify-content:center;z-index:99;padding:16px}.modal{max-width:430px;width:100%;background:#fff;border-radius:26px;padding:22px;box-shadow:0 30px 80px rgba(0,0,0,.22)}.modal h2{margin-top:0;color:var(--emerald-dark)}.notice{background:#fff7ed;border:1px solid #fed7aa;color:#9a3412;border-radius:16px;padding:12px;margin:14px 0;font-weight:700}@media(max-width:820px){.grid,.gl-cards,.exam-layout,.summary-grid{grid-template-columns:1fr}.palette{position:static}.hero-inner{align-items:flex-start}.topbar{position:static;flex-direction:column;align-items:flex-start}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="hero-inner"><div><h1>Emerald Digital Academy Premium CBT</h1><p class="subtitle">Finance & Accounts Cadre • Created by Jacinta Ewuzie • Powered by Emerald Digital Academy in partnership with Team Catalyst</p></div><div class="badge" id="versionBadge">PREMIUM VERSION</div></div></header>
+<main class="container">
+<section id="setupScreen" class="card setup"><h2>Candidate Access</h2><p class="meta">Select your grade level. The system will load only the 50 questions for your selected bank.</p><div class="notice">Live session setting: 8:00 PM – 8:45 PM. Enter your full name, session password, and grade level to begin.</div><div class="grid"><div><label>Full Name</label><input id="candidateName" placeholder="Enter full name" /></div><div><label>Session Password</label><input id="sessionPassword" placeholder="Enter password" type="password" /></div></div><label style="margin-top:16px">Select Grade Level</label><div class="gl-cards" id="glCards"><div class="gl-card" data-gl="gl7_10"><strong>GL 7–10</strong><span>Operational classroom practice, school routines and basic educational administration.</span></div><div class="gl-card" data-gl="gl12_14"><strong>GL 12–14</strong><span>Supervisory, analytical, quality assurance and school administration level.</span></div><div class="gl-card" data-gl="gl15_16"><strong>GL 15–16</strong><span>Strategic educational leadership, governance, policy and system improvement.</span></div></div><button class="btn btn-primary" id="startBtn">Start Test</button></section>
+<section id="examScreen" class="hidden"><div class="topbar"><div><div class="meta" id="candidateMeta"></div><div class="meta" id="progressMeta"></div></div><div class="timer" id="timer">25:00</div></div><div class="exam-layout"><div class="card question-card"><div class="q-label" id="qLabel"></div><div class="question-text" id="questionText"></div><div id="optionsBox"></div><div class="nav-row"><button class="btn btn-secondary" id="prevBtn">Previous</button><button class="btn btn-secondary" id="nextBtn">Next</button><button class="btn btn-danger" id="finishBtn">Finish Exam</button></div></div><aside class="card palette"><h3>Question Palette</h3><div class="pal-grid" id="paletteBox"></div><div class="pal-note">Grey = unanswered<br>Green = answered<br>Blue = current question</div></aside></div></section>
+<section id="reviewScreen" class="card hidden"><h2>Review Summary</h2><div class="summary-grid"><div class="summary-box"><strong id="scoreBox">0%</strong><div>Score</div></div><div class="summary-box"><strong id="correctBox">0</strong><div>Correct</div></div><div class="summary-box"><strong id="wrongBox">0</strong><div>Wrong</div></div><div class="summary-box"><strong id="unansweredBox">0</strong><div>Unanswered</div></div></div><div id="reviewList"></div></section>
+</main>
+<div id="modal" class="modal-backdrop hidden"><div class="modal"><h2>Submit Exam?</h2><p>Once submitted, answers cannot be changed in this session.</p><div class="nav-row"><button class="btn btn-secondary" id="cancelSubmit">Cancel</button><button class="btn btn-danger" id="confirmSubmit">Submit Now</button></div></div></div>
+<script>
+const questionBanks = {
+  "gl7_10": [
+    {
+      "question": "An Accounts Officer discovered that a payment voucher was not supported with the required receipts before payment approval. What should be the MOST appropriate action?",
+      "options": [
+        "Forward the voucher for approval since the amount is small",
+        "Return the voucher for proper attachment of supporting documents",
+        "Approve the payment to avoid delay in project execution",
+        "Replace the receipts with handwritten notes"
+      ],
+      "answer": "B",
+      "explanation": "Payment vouchers must be supported with relevant documents before approval in line with Financial Regulations to ensure accountability and transparency."
+    },
+    {
+      "question": "Which of the following BEST describes the primary purpose of a Vote Book in government accounting?",
+      "options": [
+        "To record procurement approvals only",
+        "To monitor revenue collection from ministries",
+        "To control expenditure against budgetary provisions",
+        "To authorize staff promotions"
+      ],
+      "answer": "C",
+      "explanation": "A Vote Book is maintained to ensure expenditure does not exceed approved budgetary allocations."
+    },
+    {
+      "question": "A cashier in an FCTA department failed to retire an imprest within the approved period. What should the supervising officer do FIRST?",
+      "options": [
+        "Recommend dismissal immediately",
+        "Convert the imprest into salary advance",
+        "Ignore the delay if the officer is senior",
+        "Demand immediate retirement or recovery from salary"
+      ],
+      "answer": "D",
+      "explanation": "Financial Regulations require prompt retirement of imprest, failing which recovery may be made from the officer’s salary."
+    },
+    {
+      "question": "Which procurement method is generally regarded as the standard procedure under the Public Procurement Act 2007?",
+      "options": [
+        "Selective tendering",
+        "Open competitive bidding",
+        "Emergency procurement",
+        "Restricted bidding"
+      ],
+      "answer": "B",
+      "explanation": "Open competitive bidding is the default procurement method because it promotes transparency, competition, and value for money."
+    },
+    {
+      "question": "The main objective of bank reconciliation is to:",
+      "options": [
+        "Increase internally generated revenue",
+        "Detect differences between cash book and bank records",
+        "Approve monthly salary payments",
+        "Prepare annual procurement plans"
+      ],
+      "answer": "B",
+      "explanation": "Bank reconciliation helps identify discrepancies between the cash book and bank statement for proper financial control."
+    },
+    {
+      "question": "Under Financial Regulations, who is primarily responsible for safeguarding public funds in a ministry or department?",
+      "options": [
+        "Internal Auditor",
+        "Store Officer",
+        "Accounting Officer",
+        "Procurement Officer"
+      ],
+      "answer": "C",
+      "explanation": "The Accounting Officer has overall responsibility for the proper custody and management of public funds."
+    },
+    {
+      "question": "A ministry intends to pay a contractor mobilization fee for a newly awarded project. According to procurement guidelines, the mobilization fee should normally NOT exceed:",
+      "options": [
+        "15%",
+        "50%",
+        "75%",
+        "25%"
+      ],
+      "answer": "D",
+      "explanation": "The Public Procurement Act provides that mobilization fees should generally not exceed 25% of the contract sum."
+    },
+    {
+      "question": "Which of the following expenditures is classified as recurrent expenditure?",
+      "options": [
+        "Construction of a new secretariat building",
+        "Purchase of official vehicles for a new department",
+        "Payment of staff salaries and allowances",
+        "Development of a new water treatment plant"
+      ],
+      "answer": "C",
+      "explanation": "Recurrent expenditure relates to day-to-day operational costs such as salaries, overheads, and maintenance."
+    },
+    {
+      "question": "An Internal Auditor notices repeated overpayments in a department. What should be the MOST appropriate recommendation?",
+      "options": [
+        "Introduce stronger internal control procedures",
+        "Ignore the issue pending annual audit",
+        "Stop all departmental operations indefinitely",
+        "Transfer all accounting staff immediately"
+      ],
+      "answer": "A",
+      "explanation": "Internal control measures help prevent overpayments, fraud, and financial irregularities."
+    },
+    {
+      "question": "Which of the following is the BEST description of IPSAS?",
+      "options": [
+        "Rules for staff discipline in public service",
+        "Standards for public sector financial reporting",
+        "Guidelines for political office appointments",
+        "Procedures for conducting elections"
+      ],
+      "answer": "B",
+      "explanation": "IPSAS provides internationally recognized standards for transparent and accountable public sector financial reporting."
+    },
+    {
+      "question": "An Accounts Officer observed that a payment voucher for office equipment contained an approved invoice but lacked evidence of store receipt. What should be done before processing payment?",
+      "options": [
+        "Confirm whether the items were actually taken on charge by the store unit",
+        "Replace the missing store entry with a written undertaking from the supplier",
+        "Process the payment since the invoice already carries approval signatures",
+        "Defer the issue until the next internal audit inspection"
+      ],
+      "answer": "A",
+      "explanation": "Payment for stores or equipment should only proceed after confirmation that the items have been received and properly taken on charge."
+    },
+    {
+      "question": "During vote book review, an expenditure item exceeded the approved provision under its sub-head. Which action BEST complies with financial control procedures?",
+      "options": [
+        "Continue spending since supplementary allocation may eventually come",
+        "Temporarily suspend further expenditure pending regularization",
+        "Reclassify the excess expenditure under another unrelated sub-head",
+        "Request the contractor to delay invoice submission until year end"
+      ],
+      "answer": "B",
+      "explanation": "Expenditure must not exceed approved budgetary provisions without proper authorization or virement approval."
+    },
+    {
+      "question": "A contractor submitted three quotations for the same procurement using different company names but identical contact details. What should the procurement unit MOST appropriately do?",
+      "options": [
+        "Accept the lowest quotation because competition appears satisfied",
+        "Disqualify the submissions and investigate possible collusion",
+        "Select the quotation with the fastest delivery period",
+        "Request the contractor to merge the quotations into one submission"
+      ],
+      "answer": "B",
+      "explanation": "Using multiple companies to simulate competition undermines procurement integrity and may constitute procurement fraud."
+    },
+    {
+      "question": "Which of the following BEST explains the purpose of a Board of Survey in public service financial administration?",
+      "options": [
+        "To negotiate salary increases for public officers",
+        "To supervise procurement advertisement in newspapers",
+        "To inspect and recommend disposal of unserviceable stores and assets",
+        "To approve recurrent expenditure estimates for ministries"
+      ],
+      "answer": "C",
+      "explanation": "A Board of Survey examines stores and assets periodically and recommends appropriate disposal actions for unserviceable items."
+    },
+    {
+      "question": "An officer retired an imprest with photocopies of receipts instead of originals. What should the Accounts Unit do?",
+      "options": [
+        "Accept the retirement if the expenditure appears reasonable",
+        "Request original supporting documents for verification",
+        "Approve part of the retirement and waive the balance",
+        "Convert the expenditure into overhead adjustment entries"
+      ],
+      "answer": "B",
+      "explanation": "Original supporting documents are required for proper verification and audit purposes."
+    },
+    {
+      "question": "A department repeatedly delays monthly bank reconciliation exercises. Which risk is MOST likely to arise from this weakness?",
+      "options": [
+        "Increase in pension liabilities",
+        "Unauthorized financial discrepancies remaining undetected",
+        "Reduction in budgetary allocation from headquarters",
+        "Delay in annual staff appraisal exercise"
+      ],
+      "answer": "B",
+      "explanation": "Failure to perform timely bank reconciliation may allow errors, fraud, or unauthorized transactions to remain undetected."
+    },
+    {
+      "question": "Under public sector budgeting, which of the following is BEST classified as capital expenditure?",
+      "options": [
+        "Utility bills for ministry headquarters",
+        "Monthly security service charges",
+        "Rehabilitation and expansion of drainage infrastructure",
+        "Routine office stationery purchases"
+      ],
+      "answer": "C",
+      "explanation": "Capital expenditure relates to acquisition, construction, or enhancement of long-term public assets and infrastructure."
+    },
+    {
+      "question": "An Internal Auditor discovered that revenue collectors were issuing unofficial receipts to members of the public. What should be the FIRST control measure?",
+      "options": [
+        "Suspend revenue collection activities indefinitely",
+        "Recover estimated losses from all finance staff equally",
+        "Introduce stricter receipt custody and monitoring procedures",
+        "Transfer all revenue officers to another department immediately"
+      ],
+      "answer": "C",
+      "explanation": "Strengthening receipt control procedures helps prevent revenue leakages and unauthorized collections."
+    },
+    {
+      "question": "A procurement officer split a contract into smaller components to avoid approval thresholds. This practice is BEST described as:",
+      "options": [
+        "Selective tendering",
+        "Administrative convenience",
+        "Procurement aggregation",
+        "Contract splitting"
+      ],
+      "answer": "D",
+      "explanation": "Contract splitting is a procurement offence used to circumvent approval limits and competitive procedures."
+    },
+    {
+      "question": "Which of the following BEST reflects the responsibility of an Internal Auditor in a government ministry?",
+      "options": [
+        "Authorizing contract payments before procurement approval",
+        "Reviewing financial activities to ensure compliance with regulations",
+        "Approving salary upgrades for finance officers",
+        "Supervising political activities affecting budget implementation"
+      ],
+      "answer": "B",
+      "explanation": "Internal Auditors evaluate financial operations and internal controls to ensure compliance, accountability, and efficiency."
+    },
+    {
+      "question": "A ministry discovered that several payment vouchers were processed without evidence of budget provision in the Vote Book. Which officer bears primary responsibility for preventing this lapse?",
+      "options": [
+        "The officer responsible for expenditure control and vote book management",
+        "The contractor who submitted the invoices for payment",
+        "The store officer who confirmed receipt of supplies",
+        "The staff union representative attached to the ministry"
+      ],
+      "answer": "A",
+      "explanation": "Expenditure control officers must ensure that all payments are backed by approved budgetary provisions before processing."
+    },
+    {
+      "question": "A contractor completed a renovation project, but inspection revealed substantial deviation from approved specifications. What should the Accounts Unit do before processing final payment?",
+      "options": [
+        "Process full payment because the project has been commissioned",
+        "Request confirmation that the work complies with approved specifications",
+        "Approve payment after obtaining verbal assurance from the contractor",
+        "Convert the outstanding balance into advance payment for future jobs"
+      ],
+      "answer": "B",
+      "explanation": "Final payment should only be made after proper certification that contract specifications were satisfactorily executed."
+    },
+    {
+      "question": "An Accounts Officer notices repeated alterations on cashbook entries without counter-signature. Which control concern is MOST applicable?",
+      "options": [
+        "Delayed retirement of imprest balances",
+        "Weakness in document custody procedures",
+        "Possible manipulation of accounting records",
+        "Inadequate procurement planning process"
+      ],
+      "answer": "C",
+      "explanation": "Unauthorized alterations without proper authentication may indicate manipulation or concealment of irregular transactions."
+    },
+    {
+      "question": "Under the Public Procurement Act, what is the MOST appropriate reason for using selective tendering?",
+      "options": [
+        "When procurement must be restricted to qualified specialized contractors",
+        "When the accounting officer wants to reduce administrative workload",
+        "When budgetary allocation for the project is insufficient",
+        "When all previous procurement records have been misplaced"
+      ],
+      "answer": "A",
+      "explanation": "Selective tendering may be used where only limited qualified suppliers or contractors are capable of executing specialized work."
+    },
+    {
+      "question": "An officer responsible for revenue collection failed to remit collections intact and on time. Which principle of public finance has MOST likely been violated?",
+      "options": [
+        "Fund accounting requirement",
+        "Treasury cash forecasting guideline",
+        "Prompt and complete revenue accountability",
+        "Medium-term expenditure planning process"
+      ],
+      "answer": "C",
+      "explanation": "All public revenue collected must be remitted promptly and accounted for fully in accordance with Financial Regulations."
+    },
+    {
+      "question": "A department intends to purchase office furniture through petty cash imprest to avoid procurement procedures. What should the supervising Accounts Officer do?",
+      "options": [
+        "Permit the expenditure if the furniture is urgently required",
+        "Approve partial purchase pending future regularization",
+        "Split the purchases into smaller transactions below approval threshold",
+        "Reject the arrangement and insist on due procurement process"
+      ],
+      "answer": "D",
+      "explanation": "Imprest must not be used to circumvent procurement procedures or approval thresholds."
+    },
+    {
+      "question": "Which of the following BEST explains the purpose of internal check within a ministry?",
+      "options": [
+        "To ensure that one officer controls all stages of a transaction",
+        "To reduce segregation of accounting responsibilities",
+        "To create overlapping responsibilities that reduce risk of error or fraud",
+        "To eliminate the need for internal audit review"
+      ],
+      "answer": "C",
+      "explanation": "Internal check relies on segregation and cross-verification of duties to strengthen financial control systems."
+    },
+    {
+      "question": "During audit inspection, it was discovered that obsolete stores remained in the warehouse for several years without action. What is the MOST appropriate administrative response?",
+      "options": [
+        "Continue retaining the stores until market prices improve",
+        "Initiate Board of Survey proceedings for assessment and disposal recommendation",
+        "Transfer the obsolete stores to another ministry without documentation",
+        "Dispose of the items immediately through verbal approval"
+      ],
+      "answer": "B",
+      "explanation": "Unserviceable or obsolete stores should be assessed through a Board of Survey before disposal action is taken."
+    },
+    {
+      "question": "An Accounts Officer preparing monthly payroll discovered names of retired officers still appearing on the schedule. What should be done FIRST?",
+      "options": [
+        "Remove the affected names and investigate the payroll control failure",
+        "Continue payment pending confirmation from pension department",
+        "Transfer the officers to another salary grade level temporarily",
+        "Suspend payment of all staff salaries in the department"
+      ],
+      "answer": "A",
+      "explanation": "Ghost-worker risks must be addressed immediately by removing unauthorized names and investigating the control weakness."
+    },
+    {
+      "question": "A ministry delayed responding to an audit query for several months. Which consequence is MOST likely?",
+      "options": [
+        "Automatic approval of the questioned expenditure",
+        "Conversion of the audit issue into procurement surplus",
+        "Escalation of accountability concerns and possible sanctions",
+        "Immediate closure of the ministry’s operational accounts"
+      ],
+      "answer": "C",
+      "explanation": "Failure to respond promptly to audit queries may result in disciplinary measures and heightened accountability concerns."
+    },
+    {
+      "question": "A payment voucher was presented with all supporting documents attached, but the approving officer noticed that the expenditure item was not captured in the approved cash plan for the quarter. What should be done?",
+      "options": [
+        "Defer approval pending clarification of cash plan provision",
+        "Process the payment since budget provision already exists",
+        "Convert the payment into an emergency expenditure item",
+        "Charge the expenditure temporarily to another sub-head"
+      ],
+      "answer": "A",
+      "explanation": "Availability of budget provision alone does not replace the need for compliance with approved cash management procedures."
+    },
+    {
+      "question": "Which of the following situations BEST justifies the issuance of a special imprest?",
+      "options": [
+        "Purchase of fixed assets requiring procurement advertisement",
+        "Payment of monthly utility bills for the ministry headquarters",
+        "Financing a specific official assignment requiring temporary cash advance",
+        "Settlement of contractor claims awaiting budget release"
+      ],
+      "answer": "C",
+      "explanation": "Special imprest is issued for specific assignments or activities requiring temporary advances subject to retirement."
+    },
+    {
+      "question": "An Internal Auditor discovered that one officer was responsible for initiating, approving, and recording expenditure transactions. Which control weakness is MOST evident?",
+      "options": [
+        "Delayed bank reconciliation process",
+        "Inadequate segregation of duties",
+        "Poor stores verification procedure",
+        "Excessive procurement documentation"
+      ],
+      "answer": "B",
+      "explanation": "Proper segregation of duties reduces the risk of fraud, concealment, and unauthorized transactions."
+    },
+    {
+      "question": "A ministry intends to procure highly specialized software available from only one recognized supplier. Which procurement approach is MOST appropriate?",
+      "options": [
+        "Open competitive bidding",
+        "Request for quotations from multiple retailers",
+        "Selective procurement based on specialized competence",
+        "Petty cash acquisition subject to later approval"
+      ],
+      "answer": "C",
+      "explanation": "Selective procurement may apply where specialized goods or services are available from limited qualified sources."
+    },
+    {
+      "question": "Which of the following BEST describes the purpose of commitment control in government finance?",
+      "options": [
+        "To ensure expenditure commitments remain within approved limits",
+        "To accelerate contractor mobilization payments",
+        "To simplify annual audit procedures",
+        "To eliminate the need for supplementary budgets"
+      ],
+      "answer": "A",
+      "explanation": "Commitment control helps prevent ministries from entering obligations beyond approved financial provisions."
+    },
+    {
+      "question": "During review of procurement records, it was discovered that bid opening was conducted privately without representatives of bidders present. What is the MOST likely implication?",
+      "options": [
+        "Faster procurement processing timeline",
+        "Increased flexibility in contract negotiations",
+        "Reduced compliance with procurement transparency requirements",
+        "Automatic cancellation of budgetary allocation"
+      ],
+      "answer": "C",
+      "explanation": "Public bid opening promotes transparency, fairness, and accountability in procurement proceedings."
+    },
+    {
+      "question": "A finance officer noticed frequent differences between ledger balances and subsidiary records. Which action would MOST effectively strengthen control?",
+      "options": [
+        "Consolidate all accounting functions under one officer",
+        "Introduce periodic reconciliation between control and subsidiary accounts",
+        "Suspend preparation of monthly accounts until year end",
+        "Restrict access to budget documents only"
+      ],
+      "answer": "B",
+      "explanation": "Regular reconciliation helps detect posting errors, omissions, and inconsistencies in accounting records."
+    },
+    {
+      "question": "An officer used official revenue collected from the public to settle urgent office expenses before remittance. Which principle has been violated?",
+      "options": [
+        "Revenue retention prohibition requirement",
+        "Capital expenditure control principle",
+        "Procurement planning guideline",
+        "Cash forecasting framework"
+      ],
+      "answer": "A",
+      "explanation": "Public revenue must be remitted intact and should not be diverted for unauthorized expenditure."
+    },
+    {
+      "question": "Which of the following BEST explains the role of the Tender Board in public procurement?",
+      "options": [
+        "Conducting criminal investigation of audit offences",
+        "Preparing payroll vouchers for ministries and agencies",
+        "Reviewing and approving procurement recommendations within thresholds",
+        "Issuing annual budget speeches on behalf of government"
+      ],
+      "answer": "C",
+      "explanation": "Tender Boards consider procurement recommendations and approve them within delegated financial limits."
+    },
+    {
+      "question": "A ministry failed to maintain an up-to-date asset register for newly acquired equipment. Which risk is MOST associated with this lapse?",
+      "options": [
+        "Increased pension obligations for technical staff",
+        "Difficulty tracking government assets and possible asset loss",
+        "Automatic reduction in future procurement thresholds",
+        "Delayed implementation of treasury circulars"
+      ],
+      "answer": "B",
+      "explanation": "Asset registers support accountability, identification, tracking, and safeguarding of government property."
+    },
+    {
+      "question": "An officer preparing monthly accounts discovered that a previous expenditure had been posted twice in the ledger. What is the MOST appropriate corrective action?",
+      "options": [
+        "Reverse the duplicate posting through an adjustment entry with proper authorization",
+        "Ignore the error since the annual audit will eventually detect it",
+        "Transfer the excess balance to the overhead expenditure account",
+        "Reduce subsequent expenditure entries to offset the duplication"
+      ],
+      "answer": "A",
+      "explanation": "Accounting errors should be corrected through authorized adjustment entries supported by proper documentation."
+    },
+    {
+      "question": "A contractor requested payment for variation works that were not included in the original contract scope. What should be confirmed FIRST before payment consideration?",
+      "options": [
+        "Whether the contractor has completed other unrelated projects for government",
+        "Whether proper approval exists for the variation and revised cost implication",
+        "Whether the contractor submitted the claim before financial year end",
+        "Whether sufficient funds remain under recurrent expenditure provisions"
+      ],
+      "answer": "B",
+      "explanation": "Variation works require formal approval and verification of cost implications before payment processing."
+    },
+    {
+      "question": "Which of the following situations BEST represents a procurement offence?",
+      "options": [
+        "Preparing annual procurement plans before budget approval",
+        "Obtaining additional technical clarification during bid evaluation",
+        "Dividing a procurement requirement to avoid approval thresholds",
+        "Requesting bidders to submit tax clearance certificates"
+      ],
+      "answer": "C",
+      "explanation": "Contract splitting to evade procurement thresholds is prohibited under procurement regulations."
+    },
+    {
+      "question": "A ministry discovered shortages during physical verification of stores. Which action should be taken FIRST?",
+      "options": [
+        "Write off the shortages automatically as operational losses",
+        "Replace the missing items through emergency procurement",
+        "Suspend all store transactions indefinitely",
+        "Investigate the discrepancies and determine responsibility"
+      ],
+      "answer": "D",
+      "explanation": "Store shortages must first be investigated to establish cause, accountability, and appropriate corrective action."
+    },
+    {
+      "question": "Which of the following BEST explains the purpose of IPSAS implementation in the Nigerian public sector?",
+      "options": [
+        "To reduce the number of ministries and agencies",
+        "To strengthen transparency and comparability in financial reporting",
+        "To eliminate procurement approval procedures",
+        "To decentralize salary payment administration completely"
+      ],
+      "answer": "B",
+      "explanation": "IPSAS promotes transparency, accountability, and uniformity in public sector financial reporting."
+    },
+    {
+      "question": "An Accounts Officer noticed that several advances granted to staff remained outstanding far beyond the approved retirement period. Which control measure would MOST effectively address this issue?",
+      "options": [
+        "Convert all outstanding advances into welfare allowances",
+        "Stop recording advances in the advance ledger temporarily",
+        "Enforce recovery procedures and monitor retirement deadlines closely",
+        "Transfer responsibility for advances entirely to the procurement unit"
+      ],
+      "answer": "C",
+      "explanation": "Outstanding advances should be monitored and recovered promptly where retirement requirements are violated."
+    },
+    {
+      "question": "During expenditure review, an Internal Auditor observed repeated payments to the same supplier using slightly different company names. What should raise the GREATEST concern?",
+      "options": [
+        "Possible circumvention of procurement and payment controls",
+        "Delay in annual budget implementation timetable",
+        "Excessive dependence on manual ledger posting systems",
+        "Frequent changes in government accounting policies"
+      ],
+      "answer": "A",
+      "explanation": "Multiple related company names may indicate attempts to bypass procurement rules or conceal irregular transactions."
+    },
+    {
+      "question": "Which of the following BEST describes the role of bank reconciliation in public financial management?",
+      "options": [
+        "Determining annual personnel emolument ceilings",
+        "Comparing accounting records with bank balances to identify discrepancies",
+        "Certifying procurement advertisements before publication",
+        "Reviewing capital project implementation schedules"
+      ],
+      "answer": "B",
+      "explanation": "Bank reconciliation ensures accuracy between accounting records and bank statements while identifying errors or irregularities."
+    },
+    {
+      "question": "A ministry intends to dispose of unserviceable vehicles through public auction. Which requirement is MOST important before disposal?",
+      "options": [
+        "Approval by an appropriate authority after Board of Survey recommendation",
+        "Immediate disposal once repair cost exceeds fuel allocation",
+        "Conversion of the vehicles into staff transport assets temporarily",
+        "Replacement of the vehicles before disposal authorization"
+      ],
+      "answer": "A",
+      "explanation": "Disposal of government assets requires proper assessment and approval following Board of Survey procedures."
+    },
+    {
+      "question": "An officer deliberately certified payment for goods that were never supplied to the ministry. Which principle of public service conduct has been MOST seriously breached?",
+      "options": [
+        "Budget implementation guideline",
+        "Treasury cash management procedure",
+        "Financial integrity and accountability requirement",
+        "Medium-term expenditure planning framework"
+      ],
+      "answer": "C",
+      "explanation": "Certifying payment for undelivered goods constitutes serious financial misconduct and breach of accountability standards."
+    }
+  ],
+  "gl12_14": [
+    {
+      "question": "An officer receives a Special Imprest of ₦500,000 for an approved assignment and returns with only receipts totaling ₦420,000. What should the supervising Accounts Officer do?",
+      "options": [
+        "Retire the imprest fully and ignore the balance",
+        "Require retirement of the balance or immediate refund of ₦80,000",
+        "Convert the balance to a personal advance",
+        "Charge the balance to overhead expenditure"
+      ],
+      "answer": "B",
+      "explanation": "Every imprest must be fully retired through valid receipts and/or refund of any unspent balance."
+    },
+    {
+      "question": "A Principal Accountant discovers that expenditure commitments entered into by a department will exceed the available balance under a budget sub-head by ₦18 million before quarter end. What should be the MOST appropriate action?",
+      "options": [
+        "Continue commitments pending supplementary allocation",
+        "Suspend further commitments and seek appropriate regularization",
+        "Charge the excess commitment to another unrelated sub-head",
+        "Delay recording the commitments until additional funds arrive"
+      ],
+      "answer": "B",
+      "explanation": "Commitments should not exceed approved budgetary provisions. Expenditure control requires immediate action to prevent unauthorized spending."
+    },
+    {
+      "question": "A ministry receives ₦2 million as government revenue on Monday. What should be done with the money?",
+      "options": [
+        "Pay it promptly into the approved government account",
+        "Retain it until month-end reporting",
+        "Use part of it for urgent office expenses",
+        "Transfer it temporarily to the imprest account"
+      ],
+      "answer": "A",
+      "explanation": "Government revenue must be paid intact and promptly into approved government accounts."
+    },
+    {
+      "question": "A contractor submits an invoice for completed work. Which document provides evidence that the work has been satisfactorily executed before payment?",
+      "options": [
+        "Vote Book",
+        "Audit query",
+        "Certificate of Completion or Job Completion Certificate",
+        "Cash Book"
+      ],
+      "answer": "C",
+      "explanation": "Payment should be supported by certification that the work has been completed satisfactorily."
+    },
+    {
+      "question": "A department repeatedly exceeds quarterly expenditure ceilings despite having sufficient annual budget provision. Which control weakness should concern a supervising Finance Officer most?",
+      "options": [
+        "Inadequate commitment and cash-flow management",
+        "Delayed preparation of annual estimates",
+        "Excessive use of capital expenditure provisions",
+        "Poor staff attendance monitoring"
+      ],
+      "answer": "A",
+      "explanation": "Budget provision alone does not authorize spending. Commitment and cash-flow controls are essential for expenditure management."
+    },
+    {
+      "question": "A bid opening exercise is conducted without representatives of bidders being present. What is the major concern?",
+      "options": [
+        "Budget implementation may be delayed",
+        "Contract cost may increase",
+        "Revenue targets may be affected",
+        "Transparency of the procurement process may be questioned"
+      ],
+      "answer": "D",
+      "explanation": "Open bid opening enhances transparency and confidence in procurement."
+    },
+    {
+      "question": "During bank reconciliation, a cheque issued by the ministry appears in the Cash Book but not in the bank statement. The cheque is most likely:",
+      "options": [
+        "A bank error",
+        "A direct credit",
+        "An unpresented cheque",
+        "An unauthorized payment"
+      ],
+      "answer": "C",
+      "explanation": "An unpresented cheque is one issued but not yet presented to the bank."
+    },
+    {
+      "question": "Which of the following is classified as capital expenditure?",
+      "options": [
+        "Construction of a staff office block",
+        "Payment of utility bills",
+        "Office cleaning expenses",
+        "Routine maintenance expenses"
+      ],
+      "answer": "A",
+      "explanation": "Capital expenditure results in acquisition or creation of long-term assets."
+    },
+    {
+      "question": "A procurement officer deliberately divides a procurement into smaller lots to avoid approval thresholds. This practice is known as:",
+      "options": [
+        "Competitive bidding",
+        "Selective tendering",
+        "Value engineering",
+        "Contract splitting"
+      ],
+      "answer": "D",
+      "explanation": "Contract splitting is a procurement offence under the Public Procurement Act."
+    },
+    {
+      "question": "An Internal Audit report identifies recurring control weaknesses previously reported in three consecutive quarters. What should management do FIRST?",
+      "options": [
+        "Archive the report because the issues are already known",
+        "Focus only on newly identified weaknesses",
+        "Develop corrective actions and monitor implementation",
+        "Transfer responsibility entirely to the Internal Auditor"
+      ],
+      "answer": "C",
+      "explanation": "Management is responsible for implementing corrective measures and monitoring compliance with audit recommendations."
+    },
+    {
+      "question": "A ministry purchases five new utility vehicles. What accounting record should immediately be updated?",
+      "options": [
+        "Asset Register",
+        "Cash Analysis Book",
+        "Revenue Register",
+        "Vote Charge Book"
+      ],
+      "answer": "A",
+      "explanation": "Government assets must be recorded in the Asset Register for accountability and control."
+    },
+    {
+      "question": "Following IPSAS implementation, a ministry reported liabilities that had previously not appeared in its financial statements. What is the MOST likely benefit of this change?",
+      "options": [
+        "Reduction in procurement approval requirements",
+        "Improved transparency and completeness of financial reporting",
+        "Automatic increase in budget allocation",
+        "Elimination of audit queries"
+      ],
+      "answer": "B",
+      "explanation": "IPSAS promotes fuller disclosure of assets, liabilities, revenue, and expenses, enhancing accountability."
+    },
+    {
+      "question": "A supervising officer discovers that a subordinate altered figures in a payment voucher after approval. What should be done?",
+      "options": [
+        "Ignore the alteration if the amount is small",
+        "Process the payment but document the issue",
+        "Request verbal confirmation from the approving officer",
+        "Stop processing and investigate the irregularity"
+      ],
+      "answer": "D",
+      "explanation": "Unauthorized alterations to payment documents require investigation before payment."
+    },
+    {
+      "question": "Which procurement method generally provides the greatest level of competition?",
+      "options": [
+        "Selective Tendering",
+        "Open Competitive Bidding",
+        "Single Source Procurement",
+        "Restricted Tendering"
+      ],
+      "answer": "B",
+      "explanation": "Open Competitive Bidding promotes maximum competition and transparency."
+    },
+    {
+      "question": "A ministry deducts pension contributions from employees' salaries. What should happen next?",
+      "options": [
+        "The deductions should be remitted promptly to the appropriate Pension Fund Administrators",
+        "The deductions should remain in the ministry account until year-end",
+        "The deductions should be transferred to overhead expenditure",
+        "The deductions should be held until staff retirement"
+      ],
+      "answer": "A",
+      "explanation": "Pension deductions belong to employees and must be remitted promptly to PFAs."
+    },
+    {
+      "question": "An officer receives a Special Imprest of ₦300,000 and retires ₦270,000 with valid receipts. What amount should be refunded?",
+      "options": [
+        "₦20,000",
+        "₦25,000",
+        "₦30,000",
+        "₦35,000"
+      ],
+      "answer": "C",
+      "explanation": "₦300,000 – ₦270,000 = ₦30,000 unspent balance to be refunded."
+    },
+    {
+      "question": "A Vote Book review shows that a project has consumed 85% of its annual allocation within the first quarter. What should a supervising Accounts Officer do?",
+      "options": [
+        "Continue expenditure because funds remain available",
+        "Investigate spending patterns and strengthen expenditure monitoring",
+        "Stop the project immediately",
+        "Transfer the remaining balance to another project"
+      ],
+      "answer": "B",
+      "explanation": "Unusual expenditure patterns require monitoring to prevent over-commitment and budget overruns."
+    },
+    {
+      "question": "A ministry awards a contract before obtaining the necessary procurement approval. The most immediate concern is that:",
+      "options": [
+        "Project implementation may start early",
+        "Contractor mobilization may be delayed",
+        "Revenue collection may reduce",
+        "Due process and procurement compliance may have been breached"
+      ],
+      "answer": "D",
+      "explanation": "Approvals must precede contract award to ensure compliance with procurement regulations."
+    },
+    {
+      "question": "During bank reconciliation, a direct credit appears on the bank statement but has not been entered in the Cash Book. What action should be taken?",
+      "options": [
+        "Ignore the transaction",
+        "Update the Cash Book with the direct credit",
+        "Reverse the bank entry",
+        "Record it as an unpresented cheque"
+      ],
+      "answer": "B",
+      "explanation": "Direct credits appearing in the bank statement should be entered into the Cash Book."
+    },
+    {
+      "question": "The main purpose of a Board of Survey is to:",
+      "options": [
+        "Approve budget reallocations",
+        "Investigate payroll fraud",
+        "Verify stores, assets, and unserviceable items",
+        "Award procurement contracts"
+      ],
+      "answer": "C",
+      "explanation": "Boards of Survey examine government stores and assets and recommend appropriate actions."
+    },
+    {
+      "question": "A contractor requests mobilization payment before signing the contract agreement. What should the supervising officer advise?",
+      "options": [
+        "Pay 50% of the mobilization fee",
+        "Process payment if the contractor is reputable",
+        "Obtain verbal approval from management",
+        "Ensure contractual requirements are fulfilled before payment"
+      ],
+      "answer": "D",
+      "explanation": "Mobilization payments should comply with approved contractual requirements."
+    },
+    {
+      "question": "A ministry experiences repeated revenue leakages despite regular collection activities. Which supervisory action would MOST improve accountability?",
+      "options": [
+        "Increase revenue targets only",
+        "Strengthen monitoring, reconciliation, and supervisory reviews",
+        "Replace all revenue collectors immediately",
+        "Reduce collection activities until year end"
+      ],
+      "answer": "B",
+      "explanation": "Revenue accountability improves through effective supervision, reconciliation, and monitoring controls."
+    },
+    {
+      "question": "A ministry deducts withholding tax from a contractor's payment. What is the next appropriate action?",
+      "options": [
+        "Retain the deduction until year-end",
+        "Remit the deduction to the appropriate tax authority within the prescribed period",
+        "Add the deduction to internally generated revenue",
+        "Transfer it to the pension account"
+      ],
+      "answer": "B",
+      "explanation": "Withholding tax deductions must be remitted to the relevant tax authority."
+    },
+    {
+      "question": "An audit inspection reveals that payment vouchers are frequently processed without supporting documents. What is the major risk?",
+      "options": [
+        "Increased staff workload",
+        "Delay in procurement activities",
+        "Reduction in budget utilization",
+        "Weak financial control and possible irregular expenditure"
+      ],
+      "answer": "D",
+      "explanation": "Supporting documents are essential evidence for valid payments."
+    },
+    {
+      "question": "A supervising Finance Officer notices significant differences in financial reporting practices across departments. Which framework best supports uniform reporting and comparability?",
+      "options": [
+        "Treasury Circulars only",
+        "Internal Audit Guidelines",
+        "IPSAS-based reporting standards",
+        "Departmental accounting preferences"
+      ],
+      "answer": "C",
+      "explanation": "IPSAS promotes consistency, transparency, and comparability across public sector financial reports."
+    },
+    {
+      "question": "A ministry acquired office furniture worth ₦8 million during the third quarter. Three months later, physical verification could not locate several items. Which control weakness should most concern the supervising Finance Officer?",
+      "options": [
+        "Delay in annual budget preparation",
+        "Failure to maintain proper asset accountability records and custodial controls",
+        "Excessive expenditure under recurrent votes",
+        "Late submission of procurement plans"
+      ],
+      "answer": "B",
+      "explanation": "Asset acquisition must be supported by proper recording, tagging, custody assignment, and periodic verification."
+    },
+    {
+      "question": "A revenue officer consistently remits amounts lower than the figures recorded in official receipts. What should be the FIRST supervisory response?",
+      "options": [
+        "Increase future revenue targets",
+        "Conduct reconciliation and investigate the discrepancy immediately",
+        "Wait for annual audit review",
+        "Suspend all revenue collection activities"
+      ],
+      "answer": "B",
+      "explanation": "Differences between collections and remittances indicate possible revenue leakage and require immediate investigation."
+    },
+    {
+      "question": "A department has an approved budget of ₦12 million. Actual expenditure stands at ₦9 million, while outstanding commitments amount to ₦2 million. A request for additional expenditure of ₦3 million is received. What should the supervising officer advise?",
+      "options": [
+        "Approve because actual expenditure is below budget",
+        "Approve because supplementary funding may be available",
+        "Defer or reject because only ₦1 million remains available",
+        "Transfer the expenditure to another sub-head"
+      ],
+      "answer": "C",
+      "explanation": "Available balance must consider both actual expenditure and outstanding commitments."
+    },
+    {
+      "question": "A ministry maintains several unauthorized bank accounts despite Treasury Single Account policy directives. What is the greatest financial risk?",
+      "options": [
+        "Faster procurement processing",
+        "Reduced competition among contractors",
+        "Weak cash visibility and increased risk of fund diversion",
+        "Delayed retirement of imprests"
+      ],
+      "answer": "C",
+      "explanation": "TSA promotes centralized visibility and control over government cash resources."
+    },
+    {
+      "question": "A supervising Accounts Officer notices repeated delays in retirement of advances. What is the most appropriate corrective action?",
+      "options": [
+        "Strengthen monitoring and enforce retirement deadlines",
+        "Stop all future advances permanently",
+        "Transfer responsibility to Internal Audit",
+        "Convert advances into overhead expenditure"
+      ],
+      "answer": "A",
+      "explanation": "Proper monitoring and enforcement improve accountability for advances."
+    },
+    {
+      "question": "An officer retired a Special Imprest with valid receipts but failed to refund the unspent balance. What should the supervising Accounts Officer do?",
+      "options": [
+        "Treat the balance as a standing imprest",
+        "Require immediate refund and complete retirement before closure",
+        "Convert the balance into overhead expenditure",
+        "Allow the officer to retain it for future assignments"
+      ],
+      "answer": "B",
+      "explanation": "Every Special Imprest must be fully retired through valid receipts and refund of unspent balances."
+    },
+    {
+      "question": "A payment voucher is fully approved but lacks the original supplier invoice. What should the Accounts Officer do?",
+      "options": [
+        "Process payment because approval has been obtained",
+        "Obtain verbal confirmation from the user department",
+        "Pay the contractor and request the invoice later",
+        "Withhold payment until complete supporting documentation is provided"
+      ],
+      "answer": "D",
+      "explanation": "Approval alone does not replace the requirement for complete supporting documentation."
+    },
+    {
+      "question": "A ministry has an approved budget of ₦25 million. Expenditure to date is ₦18 million and outstanding commitments amount to ₦5 million. What is the available balance?",
+      "options": [
+        "₦2 million",
+        "₦5 million",
+        "₦7 million",
+        "₦12 million"
+      ],
+      "answer": "A",
+      "explanation": "Available Balance = ₦25m − (₦18m + ₦5m) = ₦2m."
+    },
+    {
+      "question": "A Store Officer discovers shortages during stock verification. What should be the first supervisory action?",
+      "options": [
+        "Write off the shortages immediately",
+        "Recover the value from all store staff equally",
+        "Investigate the cause and reconcile records before assigning responsibility",
+        "Ignore the shortages if they are below materiality limits"
+      ],
+      "answer": "C",
+      "explanation": "Investigation and reconciliation should precede accountability decisions."
+    },
+    {
+      "question": "An audit query has remained unanswered for three months despite reminders. What should the supervising officer do?",
+      "options": [
+        "Wait until the annual audit exercise",
+        "Escalate the matter and ensure a formal response is prepared",
+        "Close the query if no fraud is established",
+        "Refer the matter to the contractor involved"
+      ],
+      "answer": "B",
+      "explanation": "Outstanding audit queries require timely management attention and escalation."
+    },
+    {
+      "question": "A procurement officer receives only one bid after an open advertisement. What should be done?",
+      "options": [
+        "Award immediately because competition was attempted",
+        "Reject the bid automatically",
+        "Divide the contract into smaller lots",
+        "Follow applicable procurement rules regarding responsiveness and further action"
+      ],
+      "answer": "D",
+      "explanation": "The number of bids alone does not determine the outcome; due process must guide the next step."
+    },
+    {
+      "question": "A supervising officer notices that revenue collection records and bank lodgement records do not agree. What should be the FIRST control action?",
+      "options": [
+        "Increase future collection targets",
+        "Conduct reconciliation and investigate variances",
+        "Close the revenue account temporarily",
+        "Wait for external auditors"
+      ],
+      "answer": "B",
+      "explanation": "Revenue reconciliation is essential for detecting leakages, errors, or possible fraud."
+    },
+    {
+      "question": "A department consistently exceeds its monthly expenditure projections although it remains within the annual budget. What is the key concern?",
+      "options": [
+        "Procurement thresholds have been exceeded",
+        "Internal audit has failed",
+        "Weak expenditure planning and cash management",
+        "The annual budget should be cancelled"
+      ],
+      "answer": "C",
+      "explanation": "Poor expenditure forecasting may create cash-flow and implementation challenges."
+    },
+    {
+      "question": "An officer deliberately alters figures in a Vote Book after expenditure has been incurred. This is primarily a case of:",
+      "options": [
+        "Budget reclassification",
+        "Administrative oversight",
+        "Accounting adjustment",
+        "Financial misconduct"
+      ],
+      "answer": "D",
+      "explanation": "Deliberate alteration of official financial records constitutes misconduct."
+    },
+    {
+      "question": "A ministry deducts ₦250,000 as withholding tax from contractor payments but has not remitted it after several months. What is the greatest risk?",
+      "options": [
+        "Reduced procurement competition",
+        "Regulatory non-compliance and possible sanctions",
+        "Increased capital expenditure",
+        "Lower audit fees"
+      ],
+      "answer": "B",
+      "explanation": "Withholding tax deductions must be remitted promptly to the relevant authority."
+    },
+    {
+      "question": "Which of the following best supports segregation of duties?",
+      "options": [
+        "Different officers authorizing, processing, and reviewing transactions",
+        "One experienced officer handling the entire payment process",
+        "Contractors certifying their own invoices",
+        "Internal audit preparing payment vouchers"
+      ],
+      "answer": "A",
+      "explanation": "Segregation of duties reduces the risk of fraud and error."
+    },
+    {
+      "question": "A bank reconciliation statement repeatedly reveals unexplained direct debits that departments cannot identify. What should management do FIRST?",
+      "options": [
+        "Ignore the transactions until year-end",
+        "Investigate the debits and obtain clarification from the bank",
+        "Reverse all bank entries automatically",
+        "Charge the debits to miscellaneous expenditure"
+      ],
+      "answer": "B",
+      "explanation": "Unexplained bank transactions require immediate investigation before any accounting treatment."
+    },
+    {
+      "question": "A supplier offers gifts to officers responsible for evaluating bids during an ongoing procurement exercise. What should the officers do?",
+      "options": [
+        "Accept the gifts but declare them later",
+        "Accept only low-value gifts",
+        "Share the gifts among committee members",
+        "Reject the gifts and maintain procurement integrity"
+      ],
+      "answer": "D",
+      "explanation": "Acceptance of gifts during procurement creates actual or perceived conflicts of interest."
+    },
+    {
+      "question": "A review of payroll records reveals that pension deductions have been made from staff salaries for six months but have not been remitted to the Pension Fund Administrators. What is the most significant implication?",
+      "options": [
+        "Budget underutilization",
+        "Breach of statutory remittance obligations and potential sanctions",
+        "Increased procurement costs",
+        "Reduction in recurrent expenditure"
+      ],
+      "answer": "B",
+      "explanation": "Pension deductions belong to employees and must be remitted promptly to PFAs."
+    },
+    {
+      "question": "A cashier discovers a shortage in cash holdings at close of business. What should be the immediate action?",
+      "options": [
+        "Report the shortage promptly and initiate reconciliation and investigation",
+        "Replace the amount personally without reporting",
+        "Wait until month-end balancing",
+        "Adjust the Cash Book to match the physical cash"
+      ],
+      "answer": "A",
+      "explanation": "Cash shortages must be reported immediately and investigated in accordance with Financial Regulations."
+    },
+    {
+      "question": "A department has an approved vote of ₦40 million. Actual expenditure is ₦26 million, while outstanding commitments amount to ₦9 million. Management proposes a new commitment of ₦8 million. What should the supervising Accounts Officer advise?",
+      "options": [
+        "Approve because the annual vote is sufficient",
+        "Approve because actual expenditure is below ₦40 million",
+        "Defer or reject because only ₦5 million remains available",
+        "Charge the commitment to another vote"
+      ],
+      "answer": "C",
+      "explanation": "Commitment control requires consideration of both expenditure and existing obligations before approving new commitments."
+    },
+    {
+      "question": "A cashier receives government revenue but issues a temporary handwritten note instead of an official receipt. What should the supervisor do?",
+      "options": [
+        "Query the practice and ensure official receipting and proper lodgement",
+        "Accept it if the amount is later entered in the Cash Book",
+        "Permit it where receipt booklets are temporarily unavailable",
+        "Treat it as an internal memo pending audit review"
+      ],
+      "answer": "A",
+      "explanation": "Government revenue must be officially receipted and lodged promptly."
+    },
+    {
+      "question": "A payment voucher has approval, invoice, and certificate of completion, but the vote has no available balance. What should be done?",
+      "options": [
+        "Process payment because documentation is complete",
+        "Charge the payment to another related vote",
+        "Withhold payment until proper budgetary provision exists",
+        "Record the payment as advance expenditure"
+      ],
+      "answer": "C",
+      "explanation": "Valid documents do not override the requirement for budgetary provision."
+    },
+    {
+      "question": "A store ledger shows 200 units of an item, but physical count shows 185 units. What is the first proper action?",
+      "options": [
+        "Recover the value from the Store Officer immediately",
+        "Reconcile records and investigate the shortage",
+        "Write off the difference as normal usage",
+        "Adjust the ledger quietly to match physical stock"
+      ],
+      "answer": "B",
+      "explanation": "Shortages require reconciliation and investigation before liability is assigned."
+    },
+    {
+      "question": "A procurement file lacks evidence of bid evaluation, but the user department insists the selected contractor is competent. What should the Accounts Officer advise?",
+      "options": [
+        "Process payment after contract execution",
+        "Accept the user department’s recommendation",
+        "Request only a price comparison schedule",
+        "Insist on complete procurement documentation before further processing"
+      ],
+      "answer": "D",
+      "explanation": "Procurement decisions must be supported by proper evaluation records."
+    }
+  ],
+  "gl15_16": [
+    {
+      "question": "A Permanent Secretary discovered that a politically exposed contractor was pressuring the ministry to bypass procurement procedures for a high-value emergency project. What should be the MOST appropriate executive response?",
+      "options": [
+        "Approve restricted procurement to maintain political relations",
+        "Delegate the decision entirely to junior procurement officers",
+        "Ensure procurement complies strictly with legal emergency procurement conditions",
+        "Suspend the project indefinitely to avoid administrative controversy"
+      ],
+      "answer": "C",
+      "explanation": "Senior officers must uphold procurement laws and ensure emergency procedures are applied only within legal provisions."
+    },
+    {
+      "question": "A ministry persistently exceeds its approved recurrent expenditure ceiling despite repeated treasury warnings. Which executive control measure would MOST effectively address the situation?",
+      "options": [
+        "Increase expenditure approvals across all departments immediately",
+        "Strengthen commitment control and enforce expenditure discipline",
+        "Convert recurrent expenditure into capital expenditure classifications",
+        "Defer preparation of monthly accounts until additional releases are received"
+      ],
+      "answer": "B",
+      "explanation": "Effective commitment control and expenditure discipline are critical executive responsibilities in public finance management."
+    },
+    {
+      "question": "An external audit report revealed systemic payroll fraud involving ghost workers across multiple departments. As Accounting Officer, what should be your FIRST strategic action?",
+      "options": [
+        "Suspend all salary payments ministry-wide indefinitely",
+        "Initiate comprehensive payroll verification and accountability investigation",
+        "Delegate the matter entirely to the pension department",
+        "Continue payroll processing pending next budget cycle review"
+      ],
+      "answer": "B",
+      "explanation": "Payroll fraud requires immediate verification, investigation, and accountability measures to prevent further losses."
+    },
+    {
+      "question": "A ministry plans to commence major capital projects despite absence of cash backing due to anticipated supplementary allocation. What should the Director of Finance advise?",
+      "options": [
+        "Commit expenditure immediately to avoid project delays",
+        "Proceed with procurement while awaiting retrospective approval",
+        "Restrict commitments until proper cash backing is obtained",
+        "Charge preliminary expenditure to contingency provisions automatically"
+      ],
+      "answer": "C",
+      "explanation": "Approved budget provisions do not replace the requirement for cash backing and expenditure authorization."
+    },
+    {
+      "question": "A senior procurement officer manipulated bid evaluation outcomes in favor of a preferred contractor. Which institutional response BEST protects public interest?",
+      "options": [
+        "Quiet reassignment of the officer to another department",
+        "Cancellation of the procurement process only",
+        "Administrative and disciplinary action supported by investigation",
+        "Verbal warning pending future compliance monitoring"
+      ],
+      "answer": "C",
+      "explanation": "Procurement manipulation requires formal investigation and disciplinary measures to preserve institutional integrity."
+    },
+    {
+      "question": "A ministry repeatedly delays remittance of statutory deductions despite adequate cash releases. Which governance concern is MOST significant?",
+      "options": [
+        "Weak fiscal responsibility and compliance culture",
+        "Excessive decentralization of procurement authority",
+        "Inadequate asset codification procedures",
+        "Delayed disposal of obsolete stores"
+      ],
+      "answer": "A",
+      "explanation": "Failure to remit statutory deductions reflects weak compliance and governance failures."
+    },
+    {
+      "question": "A Board of Enquiry established to investigate loss of public funds discovered collusion among finance officers and external contractors. What should management prioritize FIRST?",
+      "options": [
+        "Immediate recovery efforts and prosecution procedures where applicable",
+        "Suspension of all procurement activities indefinitely",
+        "Elimination of external audit reviews permanently",
+        "Transfer of accounting functions to unrelated departments"
+      ],
+      "answer": "A",
+      "explanation": "Recovery, accountability, and enforcement actions are critical after confirming collusion and financial misconduct."
+    },
+    {
+      "question": "A ministry intends to implement IPSAS fully across all departments. Which strategic outcome is MOST expected?",
+      "options": [
+        "Elimination of all audit observations permanently",
+        "Improved transparency and comparability of financial reporting",
+        "Automatic increase in capital budget allocations",
+        "Replacement of all procurement regulations with accounting standards"
+      ],
+      "answer": "B",
+      "explanation": "IPSAS implementation strengthens transparency, comparability, and accountability in public sector reporting."
+    },
+    {
+      "question": "A Director of Finance observed persistent manipulation of expenditure classification to conceal budget overruns. Which executive action is MOST appropriate?",
+      "options": [
+        "Introduce stronger financial oversight and accountability controls",
+        "Permit temporary reclassification pending supplementary budget approval",
+        "Consolidate all expenditure votes into one control account",
+        "Suspend preparation of annual financial statements temporarily"
+      ],
+      "answer": "A",
+      "explanation": "Misclassification of expenditure undermines financial reporting integrity and requires stronger oversight controls."
+    },
+    {
+      "question": "A ministry’s internal control environment weakened significantly after concentration of key accounting responsibilities in a single office. Which governance principle has MOST likely been compromised?",
+      "options": [
+        "Segregation of duties and accountability control",
+        "Capital project prioritization framework",
+        "Revenue allocation formula administration",
+        "Fiscal decentralization policy implementation"
+      ],
+      "answer": "A",
+      "explanation": "Concentration of incompatible duties weakens accountability and increases fraud risk."
+    },
+    {
+      "question": "A minister informally directed the release of funds for an unbudgeted project without appropriation approval. As Accounting Officer, what should be your MOST appropriate response?",
+      "options": [
+        "Process the payment to maintain executive relationship",
+        "Seek proper financial authorization and compliance with appropriation requirements",
+        "Split the expenditure across existing sub-heads quietly",
+        "Delay documentation until supplementary budget approval is issued retrospectively"
+      ],
+      "answer": "B",
+      "explanation": "Public expenditure must comply with appropriation and financial authorization procedures regardless of informal directives."
+    },
+    {
+      "question": "A ministry consistently records large year-end expenditures shortly before account closure, raising audit concerns about budget padding. Which executive control would BEST address this issue?",
+      "options": [
+        "Increase emergency procurement approvals during year-end",
+        "Restrict internal audit access to expenditure records temporarily",
+        "Strengthen quarterly expenditure monitoring and commitment controls",
+        "Merge recurrent and capital expenditure votes into one account"
+      ],
+      "answer": "C",
+      "explanation": "Continuous expenditure monitoring reduces artificial spending spikes and strengthens fiscal discipline."
+    },
+    {
+      "question": "A major procurement project was executed without proper needs assessment, resulting in acquisition of unusable equipment. Which governance failure is MOST evident?",
+      "options": [
+        "Weak procurement planning and accountability oversight",
+        "Excessive external audit supervision",
+        "Delay in annual appropriation approval",
+        "Over-centralization of pension administration"
+      ],
+      "answer": "A",
+      "explanation": "Poor procurement planning can lead to waste, inefficiency, and acquisition of unsuitable assets."
+    },
+    {
+      "question": "A ministry repeatedly fails to produce timely monthly accounts despite adequate staffing and automated systems. Which strategic concern should management prioritize?",
+      "options": [
+        "Overdependence on external procurement consultants",
+        "Excessive budgetary allocation for personnel cost",
+        "Weak financial reporting culture and poor accountability systems",
+        "Delayed issuance of treasury receipts by revenue officers"
+      ],
+      "answer": "C",
+      "explanation": "Persistent reporting delays indicate deeper accountability and management control weaknesses."
+    },
+    {
+      "question": "A contractor abandoned a major infrastructure project after receiving mobilization fee and partial payment certificates. Which executive lesson is MOST critical?",
+      "options": [
+        "Mobilization fees should always exceed retention fees",
+        "Contract management and performance monitoring must be strengthened",
+        "Procurement advertisements should be eliminated for urgent projects",
+        "Treasury releases should be suspended for all contractors temporarily"
+      ],
+      "answer": "B",
+      "explanation": "Strong contract monitoring and enforcement mechanisms are essential for project delivery and protection of public funds."
+    },
+    {
+      "question": "A ministry implemented GIFMIS, yet financial irregularities persisted due to unauthorized system overrides by senior officers. What is the MOST appropriate governance response?",
+      "options": [
+        "Restrict accountability reviews to junior staff only",
+        "Suspend all electronic approvals during capital budget implementation",
+        "Eliminate automated controls and return to manual accounting entirely",
+        "Strengthen system access controls and independent oversight mechanisms"
+      ],
+      "answer": "D",
+      "explanation": "Automated systems remain vulnerable without strong access control and oversight structures."
+    },
+    {
+      "question": "An audit review revealed that internally generated revenue was routinely diverted before remittance into government account. Which executive reform would MOST effectively reduce recurrence?",
+      "options": [
+        "Increase imprest limits for revenue officers",
+        "Expand use of electronic collection and centralized remittance systems",
+        "Allow temporary retention of revenue for operational convenience",
+        "Reduce internal audit involvement in revenue monitoring activities"
+      ],
+      "answer": "B",
+      "explanation": "Electronic collection systems improve transparency, traceability, and revenue accountability."
+    },
+    {
+      "question": "A senior finance officer directed subordinates to suppress adverse audit findings to avoid public criticism. Which principle has been MOST seriously compromised?",
+      "options": [
+        "Procurement decentralization policy",
+        "Budget implementation flexibility",
+        "Institutional transparency and ethical accountability",
+        "Medium-term fiscal planning process"
+      ],
+      "answer": "C",
+      "explanation": "Suppressing audit findings undermines transparency, integrity, and public accountability."
+    },
+    {
+      "question": "A ministry intends to adopt accrual IPSAS fully. Which operational challenge is MOST likely during transition?",
+      "options": [
+        "Requirement for comprehensive asset and liability recognition",
+        "Elimination of need for bank reconciliation exercises",
+        "Abolition of annual procurement planning procedures",
+        "Removal of statutory tax deduction obligations"
+      ],
+      "answer": "A",
+      "explanation": "Accrual IPSAS requires broader recognition and reporting of assets, liabilities, revenues, and expenses."
+    },
+    {
+      "question": "A Director of Finance discovered widespread use of expenditure reclassification to conceal unauthorized spending across departments. Which response is MOST appropriate?",
+      "options": [
+        "Approval of retrospective adjustments without disciplinary review",
+        "Temporary suspension of all capital budget releases indefinitely",
+        "Consolidation of all departmental expenditures into one vote head",
+        "Formal investigation combined with strengthened expenditure controls"
+      ],
+      "answer": "D",
+      "explanation": "Unauthorized expenditure concealment requires investigation and stronger financial control systems."
+    },
+    {
+      "question": "Which of the following BEST explains the strategic importance of commitment control in public financial management?",
+      "options": [
+        "It accelerates contractor mobilization before cash backing is released",
+        "It limits financial obligations to approved and sustainable expenditure levels",
+        "It allows ministries to incur expenditure ahead of appropriation approval",
+        "It centralizes all procurement approvals within the Office of the Accountant-General"
+      ],
+      "answer": "B",
+      "explanation": "Commitment control prevents government from entering obligations beyond approved financial capacity."
+    },
+    {
+      "question": "A ministry consistently records high budget performance percentages despite poor project delivery outcomes. Which executive concern is MOST justified?",
+      "options": [
+        "Overdependence on external audit consultants",
+        "Weak linkage between expenditure reporting and service delivery outcomes",
+        "Excessive use of electronic payment systems",
+        "Delayed implementation of IPSAS accrual reporting"
+      ],
+      "answer": "B",
+      "explanation": "Strong expenditure performance should correspond with measurable service delivery and project outcomes."
+    },
+    {
+      "question": "Under IPSAS Accrual Basis, which of the following represents the MOST significant governance advantage?",
+      "options": [
+        "Elimination of annual appropriation controls",
+        "Reduction in procurement documentation requirements",
+        "More comprehensive disclosure of government financial position",
+        "Automatic balancing of recurrent and capital expenditure"
+      ],
+      "answer": "C",
+      "explanation": "Accrual IPSAS improves transparency through fuller recognition of assets, liabilities, revenues, and expenses."
+    },
+    {
+      "question": "Which of the following is the MOST appropriate rationale for maintaining segregation of duties at senior finance management level?",
+      "options": [
+        "It reduces the need for external audit review",
+        "It minimizes concentration of financial control risks",
+        "It permits faster processing of unauthorized expenditure",
+        "It simplifies reclassification of expenditure during budget overruns"
+      ],
+      "answer": "B",
+      "explanation": "Segregation of duties limits opportunities for manipulation, concealment, and abuse of authority."
+    },
+    {
+      "question": "A Director of Finance observed that ministries frequently return unutilized capital releases at year-end despite substantial infrastructure deficits. Which policy concern is MOST significant?",
+      "options": [
+        "Weak budget implementation capacity and planning alignment",
+        "Excessive statutory deduction remittances",
+        "Over-centralization of procurement advertisements",
+        "Delayed disposal of obsolete government assets"
+      ],
+      "answer": "A",
+      "explanation": "Poor utilization of released funds often reflects planning, procurement, or execution weaknesses."
+    },
+    {
+      "question": "Which of the following BEST explains the relationship between fiscal discipline and public confidence?",
+      "options": [
+        "Fiscal discipline reduces the need for procurement planning",
+        "Strong financial discipline enhances credibility and accountability in governance",
+        "Fiscal discipline eliminates all forms of budget deficit",
+        "Public confidence depends primarily on contractor mobilization rates"
+      ],
+      "answer": "B",
+      "explanation": "Sound fiscal management improves trust in government stewardship of public resources."
+    },
+    {
+      "question": "A ministry repeatedly relied on emergency procurement for foreseeable operational activities. Which interpretation is MOST appropriate?",
+      "options": [
+        "The ministry is strengthening procurement flexibility",
+        "Emergency procurement may be masking weak procurement planning",
+        "Emergency procurement automatically improves implementation speed",
+        "The ministry is complying fully with procurement best practice"
+      ],
+      "answer": "B",
+      "explanation": "Frequent emergency procurement for predictable needs often indicates poor planning and weak control."
+    },
+    {
+      "question": "Which of the following is the MOST strategic objective of Treasury Single Account implementation?",
+      "options": [
+        "Elimination of all government borrowing requirements",
+        "Consolidation of government cash resources for efficient utilization and oversight",
+        "Replacement of Financial Regulations with centralized payment approvals",
+        "Restriction of ministries from preparing independent budget estimates"
+      ],
+      "answer": "B",
+      "explanation": "TSA strengthens cash management, transparency, and centralized oversight of government funds."
+    },
+    {
+      "question": "A ministry consistently delays response to audit queries raised by external auditors. Which governance implication is MOST likely?",
+      "options": [
+        "Enhanced operational independence of ministries",
+        "Improved flexibility in expenditure management",
+        "Weak accountability culture and increased reputational risk",
+        "Automatic suspension of annual budget implementation"
+      ],
+      "answer": "C",
+      "explanation": "Failure to address audit concerns weakens accountability and damages institutional credibility."
+    },
+    {
+      "question": "Which of the following BEST explains why executive management should monitor procurement concentration among a small group of contractors?",
+      "options": [
+        "It helps reduce competitive bidding requirements",
+        "It may indicate reduced competition and increased corruption risk",
+        "It eliminates delays associated with tender evaluation",
+        "It guarantees faster budget implementation performance"
+      ],
+      "answer": "B",
+      "explanation": "Excessive concentration of contracts among few vendors may signal collusion or weak competition."
+    },
+    {
+      "question": "Which of the following BEST explains why executive management should enforce strict reconciliation between budget performance reports and physical project monitoring reports?",
+      "options": [
+        "To reduce the frequency of procurement audits",
+        "To simplify preparation of annual financial statements",
+        "To centralize project implementation under the Treasury Department",
+        "To ensure financial expenditure corresponds with measurable service delivery outcomes"
+      ],
+      "answer": "D",
+      "explanation": "Financial performance should align with actual project delivery and measurable public outcomes."
+    },
+    {
+      "question": "A ministry’s internally generated revenue increased substantially, yet liquidity challenges persisted throughout the fiscal year. Which explanation is MOST plausible?",
+      "options": [
+        "Weak cash management and poor remittance coordination",
+        "Excessive application of commitment accounting principles",
+        "Over-compliance with IPSAS disclosure requirements",
+        "High concentration of capital votes in infrastructure sectors"
+      ],
+      "answer": "A",
+      "explanation": "Revenue growth alone does not guarantee liquidity where remittance, forecasting, or cash coordination is weak."
+    },
+    {
+      "question": "Which of the following BEST describes the strategic value of independent internal audit at executive management level?",
+      "options": [
+        "It replaces the role of external audit in public accountability",
+        "It eliminates the need for expenditure authorization controls",
+        "It provides continuous assurance on governance, risk, and control systems",
+        "It centralizes procurement approvals under finance departments"
+      ],
+      "answer": "C",
+      "explanation": "Internal audit provides ongoing assurance regarding effectiveness of governance and internal control systems."
+    },
+    {
+      "question": "A ministry repeatedly reclassifies recurrent expenditure as capital expenditure close to year-end. Which concern is MOST justified?",
+      "options": [
+        "Overdependence on supplementary appropriation",
+        "Possible manipulation of financial performance indicators",
+        "Weak implementation of electronic payment systems",
+        "Delayed release of personnel cost allocations"
+      ],
+      "answer": "B",
+      "explanation": "Misclassification of expenditure may conceal poor fiscal performance or distort financial reporting."
+    },
+    {
+      "question": "Which of the following BEST explains the importance of procurement planning at executive level?",
+      "options": [
+        "It guarantees automatic approval of all procurement requests",
+        "It permits ministries to bypass emergency procurement restrictions",
+        "It eliminates the need for market price intelligence",
+        "It aligns procurement activities with budget priorities and implementation timelines"
+      ],
+      "answer": "D",
+      "explanation": "Strategic procurement planning supports realistic budgeting and efficient project execution."
+    },
+    {
+      "question": "A ministry consistently records high levels of unretired advances across departments. Which governance implication is MOST significant?",
+      "options": [
+        "Reduced competitiveness during procurement evaluation",
+        "Excessive decentralization of payroll administration",
+        "Weak financial discipline and ineffective accountability mechanisms",
+        "Delayed implementation of IPSAS accrual standards"
+      ],
+      "answer": "C",
+      "explanation": "Persistent unretired advances indicate weak control systems and poor enforcement of accountability procedures."
+    },
+    {
+      "question": "Which of the following BEST explains why executive management should monitor concentration of financial approval authority?",
+      "options": [
+        "Excessive concentration increases institutional vulnerability to abuse and concealment",
+        "Concentration simplifies segregation of duties requirements",
+        "Centralized approvals eliminate the need for audit review",
+        "Concentrated authority accelerates supplementary budget approval automatically"
+      ],
+      "answer": "A",
+      "explanation": "Over-concentration of financial authority weakens checks and balances within public institutions."
+    },
+    {
+      "question": "A ministry introduced full electronic revenue collection, yet audit queries relating to revenue leakages continued. Which strategic response is MOST appropriate?",
+      "options": [
+        "Suspend electronic collection and return to manual receipting",
+        "Strengthen reconciliation, monitoring, and post-collection controls",
+        "Eliminate internal audit participation in revenue monitoring",
+        "Permit temporary retention of collected revenue by field offices"
+      ],
+      "answer": "B",
+      "explanation": "Technology alone cannot eliminate leakages without strong reconciliation and oversight mechanisms."
+    },
+    {
+      "question": "Which of the following BEST explains the governance risk associated with persistent delayed remittance of statutory deductions?",
+      "options": [
+        "It weakens confidence in institutional financial integrity and compliance culture",
+        "It improves short-term liquidity sustainability automatically",
+        "It reduces exposure to external audit observations",
+        "It simplifies management of recurrent expenditure obligations"
+      ],
+      "answer": "A",
+      "explanation": "Failure to remit deductions damages institutional credibility and breaches statutory obligations."
+    },
+    {
+      "question": "A ministry achieved 98% budget utilization but completed less than half of planned projects. Which executive conclusion is MOST appropriate?",
+      "options": [
+        "Financial expenditure efficiency does not necessarily indicate implementation effectiveness",
+        "The ministry’s procurement system is fully optimized",
+        "High expenditure utilization guarantees policy success",
+        "Budget absorption alone should determine future allocation increases"
+      ],
+      "answer": "A",
+      "explanation": "High spending levels without commensurate outcomes suggest weak implementation effectiveness or poor value realization."
+    },
+    {
+      "question": "Which of the following BEST explains why executive management should insist on periodic review of commitment registers?",
+      "options": [
+        "To reduce the need for appropriation approvals",
+        "To support unrestricted virements between expenditure heads",
+        "To monitor future financial obligations and prevent over-commitment",
+        "To eliminate delays associated with procurement advertisements"
+      ],
+      "answer": "C",
+      "explanation": "Commitment registers help management monitor outstanding obligations and maintain expenditure discipline."
+    },
+    {
+      "question": "A ministry persistently records audit queries relating to unsupported expenditure despite existence of internal control manuals. Which conclusion is MOST appropriate?",
+      "options": [
+        "Internal controls exist formally but are weak in enforcement and compliance",
+        "Audit queries are unavoidable in large ministries",
+        "Financial Regulations should be suspended temporarily",
+        "Procurement approvals should be centralized under political offices"
+      ],
+      "answer": "A",
+      "explanation": "Controls are ineffective where procedures exist only on paper without enforcement and compliance culture."
+    },
+    {
+      "question": "Which of the following BEST explains the strategic importance of IPSAS implementation in public governance?",
+      "options": [
+        "It permits ministries to bypass appropriation procedures",
+        "It guarantees elimination of all financial irregularities",
+        "It decentralizes treasury operations completely",
+        "It strengthens transparency, comparability, and accountability in reporting"
+      ],
+      "answer": "D",
+      "explanation": "IPSAS improves consistency and transparency in public financial reporting systems."
+    },
+    {
+      "question": "A ministry repeatedly delays contractor payments despite availability of approved funds and completed certifications. Which governance concern is MOST likely?",
+      "options": [
+        "Weak financial process efficiency and increased corruption exposure",
+        "Excessive budgetary allocation to capital expenditure",
+        "Over-implementation of commitment accounting principles",
+        "Excessive independence of internal audit units"
+      ],
+      "answer": "A",
+      "explanation": "Unnecessary payment delays may create inefficiency, reputational risk, and opportunities for unethical practices."
+    },
+    {
+      "question": "Which of the following BEST explains why executive management should monitor variance between approved budget and actual expenditure trends quarterly?",
+      "options": [
+        "To eliminate the need for annual audit exercises",
+        "To support early identification of fiscal risks and corrective actions",
+        "To centralize procurement approvals permanently",
+        "To permit unrestricted supplementary expenditure authorizations"
+      ],
+      "answer": "B",
+      "explanation": "Quarterly variance monitoring enables timely intervention before financial deviations worsen."
+    },
+    {
+      "question": "A ministry introduced strong electronic controls, but financial misconduct persisted through collusion among senior officers. Which executive lesson is MOST valid?",
+      "options": [
+        "Technology alone cannot replace ethical leadership and accountability enforcement",
+        "Electronic controls should replace internal audit departments entirely",
+        "Automated systems eliminate segregation-of-duty requirements",
+        "Financial misconduct occurs only where procurement systems are manual"
+      ],
+      "answer": "A",
+      "explanation": "Strong governance requires ethical culture and accountability in addition to technology-driven controls."
+    },
+    {
+      "question": "Which of the following BEST explains the strategic danger of excessive dependence on supplementary budgeting?",
+      "options": [
+        "It weakens fiscal predictability and expenditure discipline",
+        "It automatically increases internally generated revenue",
+        "It eliminates need for procurement planning",
+        "It reduces the importance of cash management systems"
+      ],
+      "answer": "A",
+      "explanation": "Frequent supplementary budgeting may indicate weak planning and unstable fiscal control."
+    },
+    {
+      "question": "A Director of Finance observed that several projects with full budgetary provision remained abandoned due to procurement disputes and litigation. Which conclusion is MOST appropriate?",
+      "options": [
+        "Budget provision alone does not guarantee implementation success",
+        "Procurement disputes improve fiscal transparency automatically",
+        "Litigation strengthens project execution timelines",
+        "Capital releases should be suspended permanently"
+      ],
+      "answer": "A",
+      "explanation": "Successful project delivery depends on procurement integrity, contract management, and execution capacity."
+    },
+    {
+      "question": "Which of the following BEST explains the governance purpose of external audit in the public sector?",
+      "options": [
+        "To assume responsibility for daily financial administration",
+        "To provide independent assurance on stewardship and accountability",
+        "To replace treasury oversight functions permanently",
+        "To approve procurement awards before contract execution"
+      ],
+      "answer": "B",
+      "explanation": "External audit provides independent review of government financial stewardship and compliance."
+    },
+    {
+      "question": "A ministry’s recurrent expenditure continued rising significantly without corresponding improvement in institutional performance. Which executive response is MOST appropriate?",
+      "options": [
+        "Increase overhead allocations across all departments equally",
+        "Reclassify part of recurrent expenditure as capital spending",
+        "Strengthen expenditure evaluation and performance-based financial oversight",
+        "Suspend preparation of medium-term expenditure frameworks temporarily"
+      ],
+      "answer": "C",
+      "explanation": "Performance-based oversight helps ensure expenditure growth translates into institutional results."
+    }
+  ]
+};
+(function(){
+const SESSION_PASSWORD='emerald';const EXAM_SECONDS=25*60;let selectedGL='',activeQuestions=[],currentIndex=0,answers=[],timerId=null,remaining=EXAM_SECONDS,candidate='',glLabel='';const $=id=>document.getElementById(id);const letters=['A','B','C','D'];
+function shuffle(arr){const a=arr.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function prepareQuestions(bank){return shuffle(bank).map(q=>{const correctText=q.options[letters.indexOf(q.answer)];const objs=q.options.map((text,idx)=>({text,originalLetter:letters[idx]}));const opts=shuffle(objs);const newAnswer=letters[opts.findIndex(o=>o.text===correctText)];return {question:q.question,options:opts.map(o=>o.text),answer:newAnswer,explanation:q.explanation}})}
+function selectGL(card){document.querySelectorAll('.gl-card').forEach(c=>c.classList.remove('active'));card.classList.add('active');selectedGL=card.dataset.gl;glLabel=card.querySelector('strong').innerText}
+document.querySelectorAll('.gl-card').forEach(card=>card.addEventListener('click',()=>selectGL(card)));
+$('startBtn').addEventListener('click',()=>{candidate=$('candidateName').value.trim();const password=$('sessionPassword').value.trim();if(!candidate)return alert('Please enter candidate full name.');if(password!==SESSION_PASSWORD)return alert('Incorrect session password.');if(!selectedGL)return alert('Please select a grade level.');activeQuestions=prepareQuestions(questionBanks[selectedGL]);answers=new Array(activeQuestions.length).fill(null);$('setupScreen').classList.add('hidden');$('examScreen').classList.remove('hidden');$('candidateMeta').textContent=candidate+' • '+glLabel+' • Finance & Accounts Cadre';renderQuestion();renderPalette();startTimer();});
+function startTimer(){updateTimer();timerId=setInterval(()=>{remaining--;updateTimer();if(remaining<=0)submitExam();},1000)}
+function updateTimer(){const m=Math.floor(Math.max(0,remaining)/60);const s=Math.max(0,remaining)%60;$('timer').textContent=String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');$('timer').classList.toggle('danger',remaining<=120)}
+function renderQuestion(){const q=activeQuestions[currentIndex];$('qLabel').textContent='Question '+(currentIndex+1)+' of '+activeQuestions.length;$('progressMeta').textContent='Answered: '+answers.filter(Boolean).length+' / '+activeQuestions.length;$('questionText').textContent=q.question;$('optionsBox').innerHTML='';q.options.forEach((opt,idx)=>{const btn=document.createElement('button');btn.className='option'+(answers[currentIndex]===letters[idx]?' selected':'');btn.innerHTML='<span class="letter">'+letters[idx]+'.</span><span>'+escapeHtml(opt)+'</span>';btn.onclick=()=>{answers[currentIndex]=letters[idx];renderQuestion();renderPalette();};$('optionsBox').appendChild(btn);});$('prevBtn').disabled=currentIndex===0;$('nextBtn').disabled=currentIndex===activeQuestions.length-1;}
+function renderPalette(){$('paletteBox').innerHTML='';activeQuestions.forEach((q,idx)=>{const b=document.createElement('button');b.textContent=idx+1;b.className='pal-btn'+(answers[idx]?' answered':'')+(idx===currentIndex?' current':'');b.onclick=()=>{currentIndex=idx;renderQuestion();renderPalette();};$('paletteBox').appendChild(b);})}
+$('prevBtn').onclick=()=>{if(currentIndex>0){currentIndex--;renderQuestion();renderPalette();}};$('nextBtn').onclick=()=>{if(currentIndex<activeQuestions.length-1){currentIndex++;renderQuestion();renderPalette();}};$('finishBtn').onclick=()=>$('modal').classList.remove('hidden');$('cancelSubmit').onclick=()=>$('modal').classList.add('hidden');$('confirmSubmit').onclick=()=>submitExam();
+function submitExam(){if(timerId)clearInterval(timerId);$('modal').classList.add('hidden');$('examScreen').classList.add('hidden');$('reviewScreen').classList.remove('hidden');let correct=0,wrong=0,unanswered=0;activeQuestions.forEach((q,i)=>{if(!answers[i])unanswered++;else if(answers[i]===q.answer)correct++;else wrong++;});const score=Math.round((correct/activeQuestions.length)*100);$('scoreBox').textContent=score+'%';$('correctBox').textContent=correct;$('wrongBox').textContent=wrong;$('unansweredBox').textContent=unanswered;renderReview();window.scrollTo(0,0);}
+function renderReview(){$('reviewList').innerHTML='';activeQuestions.forEach((q,i)=>{const user=answers[i]||'Unanswered';const status=user===q.answer?'correct':(user==='Unanswered'?'wrong':'wrong');const div=document.createElement('div');div.className='review-item';div.innerHTML='<strong>Question '+(i+1)+'</strong><p>'+escapeHtml(q.question)+'</p><p>Your answer: <span class="'+status+'">'+user+'</span> | Correct answer: <span class="correct">'+q.answer+'</span></p><p><strong>Explanation:</strong> '+escapeHtml(q.explanation)+'</p>';$('reviewList').appendChild(div);})}
+function escapeHtml(str){return String(str).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));}
+})();
+</script>
+</body></html>
